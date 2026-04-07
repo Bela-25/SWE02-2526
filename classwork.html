@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Classwork 02 - Quotes App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: #f0f4f8;
+      margin: 0;
+    }
+    h1 { color: #333; }
+    #quote-box {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 600px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    #quote-text {
+      font-size: 22px;
+      font-style: italic;
+      color: #444;
+    }
+    #quote-author {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #888;
+    }
+    button {
+      margin-top: 25px;
+      padding: 12px 30px;
+      font-size: 16px;
+      background: #6c63ff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover { background: #574fd6; }
+  </style>
+</head>
+<body>
+  <h1>Random Quote Generator</h1>
+  <div id="quote-box">
+    <p id="quote-text">Click the button to get a quote!</p>
+    <p id="quote-author"></p>
+    <button id="getQuote">Get New Quote ✨</button>
+  </div>
+
+  <script src="classwork.js"></script>
+</body>
+</html>
